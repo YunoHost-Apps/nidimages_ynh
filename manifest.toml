@@ -32,6 +32,10 @@ ram.runtime = "50M"
     [install.domain]
     type = "domain"
 
+    [install.path]
+    type = "path"
+    default = "/"
+
     [install.init_main_permission]
     type = "group"
     default = "visitors"
@@ -40,10 +44,10 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://git.sitegui.dev/sitegui/nidimages/releases/download/v1.5/nidimages-x86_64-unknown-linux-musl.zip"
-    amd64.sha256 = "5a5b3b3d7093575193133dc16f302dad05e45f8e9ec5b6dd197a2130d55a0853"
-    arm64.url = "https://git.sitegui.dev/sitegui/nidimages/releases/download/v1.5/nidimages-aarch64-unknown-linux-musl.zip"
-    arm64.sha256 = "57c7339acbeb2e5567d9ddf0a26586db3ddd7104a85094f3e242d4f8f6604888"
+    amd64.url = "https://git.sitegui.dev/sitegui/nidimages/releases/download/v1.6/nidimages-x86_64-unknown-linux-musl.zip"
+    amd64.sha256 = "06cf3dfc11051cce960d8eb40daabaf00a6c08714480438e9299732e7d46234e"
+    arm64.url = "https://git.sitegui.dev/sitegui/nidimages/releases/download/v1.6/nidimages-aarch64-unknown-linux-musl.zip"
+    arm64.sha256 = "0882cf98da48599caaf6ae70dcdd8a48ef2ca1c9bb96af1413a064ad9bcd84ca"
     in_subdir = false
     autoupdate.strategy = "latest_forgejo_release"
     autoupdate.asset.amd64 = "nidimages-x86_64-unknown-linux-musl\\.zip"
